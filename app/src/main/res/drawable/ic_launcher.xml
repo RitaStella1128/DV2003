@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher: MiniDV cassette front. Smoke shell, cream label with red stripe, reel window with two 6-spoke reels.
+     Flat fills only. Text omitted (vector drawables have no text primitive). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <!-- shell -->
+    <path android:fillColor="#22252A" android:pathData="M6,9h36a2.5,2.5 0,0 1,2.5 2.5v25a2.5,2.5 0,0 1,-2.5 2.5h-36a2.5,2.5 0,0 1,-2.5 -2.5v-25a2.5,2.5 0,0 1,2.5 -2.5z" />
+    <!-- label: cream band + red stripe + ruled line -->
+    <path android:fillColor="#F2EDDC" android:pathData="M7,12h34v10h-34z" />
+    <path android:fillColor="#D23B2E" android:pathData="M7,12h34v3h-34z" />
+    <path android:fillColor="#8FA3C8" android:pathData="M9,19.5h30v0.6h-30z" />
+    <!-- reel window -->
+    <path android:fillColor="#000000" android:fillAlpha="0.6" android:pathData="M10,25h28v11h-28z" />
+    <!-- reels: tape pack, cream hub, smoke centre -->
+    <path android:fillColor="#000000" android:pathData="M17,25.5a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z" />
+    <path android:fillColor="#000000" android:pathData="M31,25.5a5,5 0,1 1,0 10a5,5 0,1 1,0 -10z" />
+    <path android:fillColor="#F2EDDC" android:pathData="M17,28.3a2.2,2.2 0,1 1,0 4.4a2.2,2.2 0,1 1,0 -4.4z" />
+    <path android:fillColor="#F2EDDC" android:pathData="M31,28.3a2.2,2.2 0,1 1,0 4.4a2.2,2.2 0,1 1,0 -4.4z" />
+    <path android:fillColor="#22252A" android:pathData="M17,29.4a1.1,1.1 0,1 1,0 2.2a1.1,1.1 0,1 1,0 -2.2z" />
+    <path android:fillColor="#22252A" android:pathData="M31,29.4a1.1,1.1 0,1 1,0 2.2a1.1,1.1 0,1 1,0 -2.2z" />
+    <!-- 6 spokes per reel: dark radial cuts across the cream hub -->
+    <path android:strokeColor="#22252A" android:strokeWidth="0.45"
+        android:pathData="M17,29.3v-0.9M17,31.7v0.9M15.961,29.9l-0.78,-0.45M18.039,31.1l0.78,0.45M18.039,29.9l0.78,-0.45M15.961,31.1l-0.78,0.45" />
+    <path android:strokeColor="#22252A" android:strokeWidth="0.45"
+        android:pathData="M31,29.3v-0.9M31,31.7v0.9M29.961,29.9l-0.78,-0.45M32.039,31.1l0.78,0.45M32.039,29.9l0.78,-0.45M29.961,31.1l-0.78,0.45" />
+</vector>
